@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://inamigos-foundation-aniket.vercel.app/sitemap.xml
