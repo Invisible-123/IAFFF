@@ -2,8 +2,6 @@
 
 <div align="center">
   <img src="https://inamigos-foundation-aniket.vercel.app/assets/logo.webp" alt="InAmigos Foundation Logo" width="150" />
-</div>
-<h3><strong>🌍 <a href="https://inamigos-foundation-aniket.vercel.app/" target="_blank">View Live Website</a> 🔗</strong></h3>
 
 Welcome to the internship assignment project repository for the **InAmigos Foundation** website revamp. This platform was designed to serve the community, boost engagement, and provide complete transparency into the NGO's operations. The primary objective of this internship project was to engineer a highly performant, accessible, and deeply SEO-optimized website to maximize community outreach.
 
@@ -143,6 +141,6 @@ As an organization committed to absolute transparency, the foundation holds the 
 
 > **Internship Portfolio Project**
 >
-> This repository is **NOT** the official repository of the InAmigos Foundation. It is a personal portfolio and internship project developed by **[Aniket Kumar Sinha](https://www.linkedin.com/in/aniketsinha-dev)** during an internship assignment with the organization. The logos, trademarks, and organization details used within this project belong to their respective owners (InAmigos Foundation) and are used here solely for demonstrative and educational purposes as part of the internship deliverables. For the official InAmigos Foundation website, please visit [inamigosfoundation.org.in](https://inamigosfoundation.org.in/).
+> This repository is **NOT** the official repository of the InAmigos Foundation. It is a personal portfolio and internship project developed by Anish Kumar during an internship assignment with the organization. The logos, trademarks, and organization details used within this project belong to their respective owners (InAmigos Foundation) and are used here solely for demonstrative and educational purposes as part of the internship deliverables. For the official InAmigos Foundation website, please visit [inamigosfoundation.org.in](https://inamigosfoundation.org.in/).
 
-_Developed with ❤️ by [Aniket Kumar Sinha](https://www.linkedin.com/in/aniketsinha-dev)_
+Developed with ❤️ by Anish Kumar
